@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Flask</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="calculator">
+
+    <div class="display">
+        {{ display }}
+    </div>
+
+    <div class="buttons">
+
+        <form method="POST" action="/clear">
+            <button class="btn danger">C</button>
+        </form>
+
+        <form method="POST" action="/delete">
+            <button class="btn danger">⌫</button>
+        </form>
+
+        <form method="POST" action="/input">
+            <button class="btn op" name="valor" value="/">÷</button>
+        </form>
+
+        <form method="POST" action="/input"><button class="btn" name="valor" value="7">7</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="8">8</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="9">9</button></form>
+        <form method="POST" action="/input"><button class="btn op" name="valor" value="*">×</button></form>
+
+        <form method="POST" action="/input"><button class="btn" name="valor" value="4">4</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="5">5</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="6">6</button></form>
+        <form method="POST" action="/input"><button class="btn op" name="valor" value="-">−</button></form>
+
+        <form method="POST" action="/input"><button class="btn" name="valor" value="1">1</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="2">2</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value="3">3</button></form>
+        <form method="POST" action="/input"><button class="btn op" name="valor" value="+">+</button></form>
+
+        <form method="POST" action="/input"><button class="btn zero" name="valor" value="0">0</button></form>
+        <form method="POST" action="/input"><button class="btn" name="valor" value=".">.</button></form>
+
+        <form method="POST" action="/calculate">
+            <button class="btn equal">=</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
